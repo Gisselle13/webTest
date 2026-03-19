@@ -1,0 +1,50 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+/* =========================================
+   NEXUS FUTURISTIC THEME — Global Styles
+   ========================================= */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --neon-cyan:    #00f5ff;
+  --neon-blue:    #0066ff;
+  --neon-purple:  #9b00ff;
+  --neon-pink:    #ff0099;
+  --neon-green:   #00ff88;
+  --dark-bg:      #020812;
+  --dark-panel:   #040d1a;
+  --dark-card:    #071428;
+  --grid-line:    rgba(0, 245, 255, 0.06);
+  --text-primary: #e0f4ff;
+  --text-dim:     rgba(180, 220, 255, 0.5);
+  --border-glow:  rgba(0, 245, 255, 0.35);
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  background-color: var(--dark-bg);
+  color: var(--text-primary);
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+}
+
+/* Scrollbar futurista */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--dark-bg); }
+::-webkit-scrollbar-thumb { background: var(--neon-cyan); border-radius: 2px; }
+
+/* Selección de texto */
+::selection {
+  background: rgba(0, 245, 255, 0.25);
+  color: #fff;
+}

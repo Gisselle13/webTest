@@ -1,0 +1,9 @@
+<div class="noticias-container">
+  <h2>Noticias Recientes</h2>
+  <ul>
+    <li *ngFor="let noticia of noticias">
+      <h3>{{ noticia.titulo }}</h3>
+      <p>{{ noticia.descripcion }}</p>
+    </li>
+  </ul>
+</div>

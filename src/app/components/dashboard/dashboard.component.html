@@ -1,0 +1,48 @@
+<div class="page-container">
+  <div class="page-header">
+    <div class="page-title-group">
+      <span class="page-tag">MOD-01</span>
+      <h1 class="page-title">DASHBOARD CENTRAL</h1>
+    </div>
+    <div class="page-time">{{ now }}</div>
+  </div>
+
+  <div class="metrics-grid">
+    <div class="metric-card" *ngFor="let m of metrics" [style.--accent]="m.color">
+      <div class="metric-label">{{ m.label }}</div>
+      <div class="metric-value">{{ m.value }}</div>
+      <div class="metric-bar">
+        <div class="metric-fill" [style.width]="m.pct + '%'" ></div>
+      </div>
+      <div class="metric-sub">{{ m.pct }}% capacidad</div>
+    </div>
+  </div>
+
+  <div class="log-panel">
+    <div class="log-header">
+      <span class="log-title">// LOG DEL SISTEMA</span>
+      <span class="log-badge">EN VIVO</span>
+    </div>
+    <div class="log-list">
+      <div class="log-entry" *ngFor="let e of logs" [class]="'log-' + e.type">
+        <span class="log-ts">{{ e.ts }}</span>
+        <span class="log-msg">{{ e.msg }}</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="social-links" style="margin-top:32px; text-align:center;">
+    <a href="https://facebook.com" target="_blank" title="Facebook">
+      <i class="fab fa-facebook"></i>
+    </a>
+    <a href="https://twitter.com" target="_blank" title="Twitter">
+      <i class="fab fa-twitter"></i>
+    </a>
+    <a href="https://instagram.com" target="_blank" title="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://linkedin.com" target="_blank" title="LinkedIn">
+      <i class="fab fa-linkedin"></i>
+    </a>
+  </div>
+</div>

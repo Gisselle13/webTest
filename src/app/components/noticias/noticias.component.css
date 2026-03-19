@@ -1,0 +1,32 @@
+.noticias-container {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.noticias-container h2 {
+  color: #2c3e50;
+  margin-bottom: 16px;
+}
+
+.noticias-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.noticias-container li {
+  margin-bottom: 18px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 10px;
+}
+
+.noticias-container h3 {
+  color: #2980b9;
+  margin: 0 0 6px 0;
+}
+
+.noticias-container p {
+  margin: 0;
+  color: #555;
+}
